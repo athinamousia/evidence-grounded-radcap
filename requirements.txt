@@ -1,0 +1,7 @@
+anthropic
+datasets
+numpy
+open_clip_torch
+Pillow
+pydantic>=2
+torch
